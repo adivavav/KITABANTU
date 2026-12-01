@@ -30,6 +30,7 @@ Use PHP 8.2 compatible with composer.json, Composer and a fresh local MySQL data
 ## User Flow
 
 ```mermaid
+%%{init: {"theme": "neutral"}}%%
 flowchart TD
     A["Browse donation programs"] --> B["Open a program"]
     B --> C["Submit donation and select a payment method"]
@@ -43,6 +44,7 @@ flowchart TD
 This view covers the core foreign keys declared by the donation migrations.
 
 ```mermaid
+%%{init: {"theme": "neutral"}}%%
 erDiagram
     ADMIN ||--o{ PROGRAM_DONASI : manages
     PROGRAM_DONASI ||--o{ DONASI : receives

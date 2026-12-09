@@ -1,7 +1,5 @@
-![KITABANTU conceptual project illustration](portfolio-art.png)
-
 # KITABANTU
-
+<img width="1920" height="1080" alt="kitabantu-clean" src="https://github.com/user-attachments/assets/6632fe66-509f-4aaa-9ac9-bdf6f85f0a42" />
 KITABANTU is a Laravel donation platform. Donors can browse campaigns and review their donations. The admin dashboard is used to manage campaigns, donors, and payment records.
 
 ## Key Features
